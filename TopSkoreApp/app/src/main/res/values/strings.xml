@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Top Skóre App</string>
+    <string name="top_skore_label">Top skóre:</string>
+    <string name="hra">Hra</string>
+    <string name="nuluj">Nuluj</string>
+</resources>
+
